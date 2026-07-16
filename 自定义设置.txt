@@ -1,0 +1,20 @@
+function main(config) {
+    // 1. 自定义延迟测试参数
+    const CUSTOM_URL = "https://www.apple.com/library/test/success.html"; // 测速链接
+    const CUSTOM_TIMEOUT = 3000; // 超时时间 (毫秒)
+    const CUSTOM_TOLERANCE = 30; // 容忍度 (毫秒)[reference:1][reference:2]
+
+    // 2. 遍历所有代理组 (proxy-groups)
+    if (config["proxy-groups"]) {
+        config["proxy-groups"].forEach(group => {
+            // 3. 针对 url-test 或 fallback 类型的组进行修改
+            if (group.type === "url-test" || group.type === "fallback") {
+                group.url = CUSTOM_URL; // 修改测速链接
+                group.timeout = CUSTOM_TIMEOUT; // 修改超时时间
+                group.tolerance = CUSTOM_TOLERANCE; // 添加容忍度参数[reference:3][reference:4]
+                // (可选) group.interval = 300; // 调整测速间隔
+            }
+        });
+    }
+    return config;
+}
