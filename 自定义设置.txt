@@ -1,8 +1,8 @@
 function main(config) {
     // 1. 自定义延迟测试参数
     const CUSTOM_URL = "https://www.apple.com/library/test/success.html"; // 测速链接
-    const CUSTOM_TIMEOUT = 3000; // 超时时间 (毫秒)
-    const CUSTOM_TOLERANCE = 30; // 容忍度 (毫秒)[reference:1][reference:2]
+    const CUSTOM_TIMEOUT = 8000; // 超时时间 (毫秒)
+    const CUSTOM_TOLERANCE = 100; // 容忍度 (毫秒)[reference:1][reference:2]
 
     // 2. 遍历所有代理组 (proxy-groups)
     if (config["proxy-groups"]) {
@@ -18,3 +18,14 @@ function main(config) {
     }
     return config;
 }
+// http://www.apple.com/library/test/success.html
+// http://www.gstatic.com/generate_204 谷歌
+// http://www.google-analytics.com/generate_204
+// http://connectivitycheck.gstatic.com/generate_204
+// http://www.msftconnecttest.com/connecttest.txt 微软
+// http://connectivitycheck.platform.hicloud.com/generate_204 华为
+// http://www.v2ex.com/generate_204V2ex
+// http://connect.rom.miui.com/generate_204 小米
+// http://detectportal.firefox.com/success.txt Firefox
+// https://cp.cloudflare.com/generate_204
+// http://www.gstatic.com/generate_204
