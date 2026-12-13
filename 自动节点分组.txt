@@ -277,3 +277,14 @@ const main = (config) => {
   console.log("🎉 配置更新完成");
   return config;
 };
+// http://www.apple.com/library/test/success.html
+// http://www.gstatic.com/generate_204 谷歌
+// http://www.google-analytics.com/generate_204
+// http://connectivitycheck.gstatic.com/generate_204
+// http://www.msftconnecttest.com/connecttest.txt 微软
+// http://connectivitycheck.platform.hicloud.com/generate_204 华为
+// http://www.v2ex.com/generate_204V2ex
+// http://connect.rom.miui.com/generate_204 小米
+// http://detectportal.firefox.com/success.txt Firefox
+// https://cp.cloudflare.com/generate_204
+// http://www.gstatic.com/generate_204
